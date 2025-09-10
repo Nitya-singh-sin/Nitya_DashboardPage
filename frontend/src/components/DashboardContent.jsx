@@ -74,8 +74,8 @@ const DashboardContent = () => {
                     alt="Rocket" 
                     className="w-full h-full object-cover rounded-lg"
                   />
-                  <div className="absolute -top-4 -right-4 bg-blue-500 text-white p-2 rounded-full">
-                    <FaRocket className="h-5 w-5" />
+                  <div>
+                    {/* <FaRocket className="h-5 w-5" /> */}
                   </div>
                 </div>
               </div>
@@ -84,7 +84,7 @@ const DashboardContent = () => {
 
           <div className="bg-gradient-to-br from-blue-500 to-blue-700 p-6 rounded-xl shadow text-white">
             <h2 className="text-xl font-semibold mb-4">Work with the rockets</h2>
-            <p className="mb-6 text-blue-100">
+            <p className="text-3xl mb-6 text-blue-100">
               Wealth creation is an evolutionarily recent positive-sum game. It is all about who take the opportunity first.
             </p>
             <button className="px-4 py-2 bg-white text-blue-600 rounded-md text-sm font-medium hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
